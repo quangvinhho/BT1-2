@@ -87,12 +87,12 @@ body {
 .form-group-textarea label {
     font-size: 15px;
     color: #000;
-    display: block; /* Ép chữ rớt xuống dòng cho textarea */
+    display: block; 
     margin-bottom: 10px;
 }
 .form-group-textarea textarea {
     width: 100%;
-    border: 1px solid #555; /* Khungtextarea có đủ 4 viền theo mẫu */
+    border: 1px solid #555; 
     padding: 10px;
     outline: none;
     font-size: 14px;
